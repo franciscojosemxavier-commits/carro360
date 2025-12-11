@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>Carro 360 Interativo</title>
+<style>
+  body, html { margin: 0; height: 100%; overflow: hidden; }
+  #viewer { width: 100%; height: 100%; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css"/>
+</head>
+<body>
+<div id="viewer"></div>
+<script>
+pannellum.viewer('viewer', {
+    "type": "equirectangular",
+    "panorama": "Create_an_equirectangular_360-degree_panoramic_ima.png",
+    "autoLoad": true,
+    "hotSpots": [
+        {
+            "pitch": -2,
+            "yaw": -20,
+            "type": "info",
+            "text": "Versículo do Dia",
+            "URL": "https://www.bibliaon.com/versiculo_do_dia/"
+        },
+        {
+            "pitch": -5,
+            "yaw": 5,
+            "type": "info",
+            "text": "Instagram do Chico",
+            "URL": "https://www.instagram.com/chico_xavier32"
+        }
+    ]
+});
+</script>
+</body>
+</html>
